@@ -52,17 +52,15 @@
 <!-- AUTO:STATS:START -->
 | Public projects | Stars earned | Active in last 30 days | Top languages |
 |:-:|:-:|:-:|:-:|
-| **7** | **0** | **4** | JavaScript (3) · CSS (1) · HTML (1) · TypeScript (1) |
+| **3** | **0** | **1** | JavaScript (1) · HTML (1) · TypeScript (1) |
 <!-- AUTO:STATS:END -->
 
 ### 🔨 Recently shipped
 
 <!-- AUTO:RECENT:START -->
-- **[leadflow-ai](https://github.com/ansari8110/leadflow-ai)**: AI lead automation: classifies website enquiries, writes personal reply emails and saves leads to a dashboard. Cloudflare Pages, Workers AI, D1, n8n. <sub>(updated 2026-12-21)</sub>
-- **[ai-mini-apps](https://github.com/ansari8110/ai-mini-apps)**: Small AI-powered web apps for small businesses, built with free AI APIs and deployed on Cloudflare Pages <sub>(updated 2026-12-21)</sub>
-- **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-21)</sub>
-- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)** <sub>(updated 2026-12-21)</sub>
-- **[DRAW-PIPLINE](https://github.com/ansari8110/DRAW-PIPLINE)** <sub>(updated 2025-12-29)</sub>
+- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)**: Free online card & logo maker: 400+ wedding, birthday, festival and visiting card templates, a full design studio, animations and HD/PDF/MP4 export, all in the browser. <sub>(updated 2026-12-21)</sub>
+- **[DRAW-PIPLINE](https://github.com/ansari8110/DRAW-PIPLINE)**: Drag-and-drop AI pipeline builder: connect LLM, prompt, condition, file and integration nodes on a visual canvas. React + React Flow. <sub>(updated 2025-12-29)</sub>
+- **[SRV-assignment](https://github.com/ansari8110/SRV-assignment)**: Responsive multi-section website with hero slider, blog grid, animations and accessibility helpers. Semantic HTML, modular CSS, vanilla JS. <sub>(updated 2025-12-27)</sub>
 <!-- AUTO:RECENT:END -->
 
 ## 🌱 How I grow, every day
