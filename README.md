@@ -66,13 +66,14 @@ Every project below is running live on Cloudflare. Click a button to try it.
 <!-- AUTO:STATS:START -->
 | Public projects | Stars earned | Active in last 30 days | Top languages |
 |:-:|:-:|:-:|:-:|
-| **3** | **0** | **1** | JavaScript (1) · HTML (1) · TypeScript (1) |
+| **4** | **0** | **2** | CSS (1) · JavaScript (1) · HTML (1) · TypeScript (1) |
 <!-- AUTO:STATS:END -->
 
 ### 🔨 Recently shipped
 
 <!-- AUTO:RECENT:START -->
-- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)**: Free online card & logo maker: 400+ wedding, birthday, festival and visiting card templates, a full design studio, animations and HD/PDF/MP4 export, all in the browser. <sub>(updated 2026-12-21)</sub>
+- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)**: Free online card & logo maker: 400+ wedding, birthday, festival and visiting card templates, a full design studio, animations and HD/PDF/MP4 export, all in the browser. <sub>(updated 2026-12-21 · [▶ open live](https://wedd-ing-card-web.pages.dev))</sub>
+- **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-21 · [▶ open live](https://chai-crumbs-cafe.pages.dev))</sub>
 - **[DRAW-PIPLINE](https://github.com/ansari8110/DRAW-PIPLINE)**: Drag-and-drop AI pipeline builder: connect LLM, prompt, condition, file and integration nodes on a visual canvas. React + React Flow. <sub>(updated 2025-12-29)</sub>
 - **[SRV-assignment](https://github.com/ansari8110/SRV-assignment)**: Responsive multi-section website with hero slider, blog grid, animations and accessibility helpers. Semantic HTML, modular CSS, vanilla JS. <sub>(updated 2025-12-27)</sub>
 <!-- AUTO:RECENT:END -->
