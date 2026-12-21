@@ -46,7 +46,18 @@ def replace(text, name, body):
 
 
 def main():
-    repos = [r for r in all_repos() if not r["fork"] and not r.get("archived") and r.get("size", 1) > 0
+    now = dt.datetime.now(dt.timezone.utc)
+
+    def parse(ts):
+        return dt.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+
+    def is_empty(r):
+        # GitHub reports size 0 for a few days after new pushes, so only treat
+        # a repo as empty when it is size 0 AND has not been pushed recently.
+        return r.get("size", 1) == 0 and now - parse(r["pushed_at"]) > dt.timedelta(days=7)
+
+    repos = [r for r in all_repos()
+             if not r["fork"] and not r.get("archived") and not is_empty(r)
              and r["name"].lower() not in SKIP]
     stars = sum(r["stargazers_count"] for r in repos)
     langs = collections.Counter(r["language"] for r in repos if r["language"])
