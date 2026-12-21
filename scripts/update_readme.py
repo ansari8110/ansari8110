@@ -45,7 +45,8 @@ def replace(text, name, body):
 
 
 def main():
-    repos = [r for r in all_repos() if not r["fork"] and r["name"].lower() not in SKIP]
+    repos = [r for r in all_repos() if not r["fork"] and not r.get("archived") and r.get("size", 1) > 0
+             and r["name"].lower() not in SKIP]
     stars = sum(r["stargazers_count"] for r in repos)
     langs = collections.Counter(r["language"] for r in repos if r["language"])
     top_langs = " · ".join(f"{lang} ({n})" for lang, n in langs.most_common(6))
