@@ -15,6 +15,7 @@ USER = os.environ.get("PROFILE_USER", "ansari8110")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README = os.path.join(os.path.dirname(__file__), "..", "README.md")
 SKIP = {USER.lower()}  # the profile repo itself
+LIVE_SITES = os.path.join(os.path.dirname(__file__), "..", "live-sites.json")
 
 
 def api(path):
@@ -62,12 +63,19 @@ def main():
         f"| **{len(repos)}** | **{stars}** | **{active}** | {top_langs or '-'} |",
     ])
 
+    try:
+        with open(LIVE_SITES, encoding="utf-8") as f:
+            live_sites = json.load(f)
+    except FileNotFoundError:
+        live_sites = {}
+
     recent = sorted(repos, key=lambda r: r["pushed_at"], reverse=True)[:5]
     lines = []
     for r in recent:
         day = r["pushed_at"][:10]
         desc = (r["description"] or "").strip()
-        live = f" · [live]({r['homepage']})" if r.get("homepage") else ""
+        url = r.get("homepage") or live_sites.get(r["name"])
+        live = f" · [▶ open live]({url})" if url else ""
         lines.append(
             f"- **[{r['name']}]({r['html_url']})**"
             + (f": {desc}" if desc else "")
