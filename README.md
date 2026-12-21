@@ -50,13 +50,19 @@
 ## 📈 Live GitHub activity
 
 <!-- AUTO:STATS:START -->
-_Updated automatically every day by GitHub Actions._
+| Public projects | Stars earned | Active in last 30 days | Top languages |
+|:-:|:-:|:-:|:-:|
+| **7** | **0** | **4** | JavaScript (3) · CSS (1) · HTML (1) · TypeScript (1) |
 <!-- AUTO:STATS:END -->
 
 ### 🔨 Recently shipped
 
 <!-- AUTO:RECENT:START -->
-_Updated automatically every day by GitHub Actions._
+- **[leadflow-ai](https://github.com/ansari8110/leadflow-ai)**: AI lead automation: classifies website enquiries, writes personal reply emails and saves leads to a dashboard. Cloudflare Pages, Workers AI, D1, n8n. <sub>(updated 2026-12-21)</sub>
+- **[ai-mini-apps](https://github.com/ansari8110/ai-mini-apps)**: Small AI-powered web apps for small businesses, built with free AI APIs and deployed on Cloudflare Pages <sub>(updated 2026-12-21)</sub>
+- **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-21)</sub>
+- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)** <sub>(updated 2026-12-21)</sub>
+- **[DRAW-PIPLINE](https://github.com/ansari8110/DRAW-PIPLINE)** <sub>(updated 2025-12-29)</sub>
 <!-- AUTO:RECENT:END -->
 
 ## 🌱 How I grow, every day
@@ -76,4 +82,5 @@ I'm open to **full-time roles** (Frontend, Full-Stack, React Native) and **freel
 📍 Jaipur, India · 💬 [Message me on LinkedIn](https://www.linkedin.com/in/faisal-ansari-4b8a561b9) · ⭐ Like my work? Star a repo, it helps a lot!
 
 <!-- AUTO:UPDATED:START -->
+<p align="center"><sub>Last refreshed automatically on 21 Dec 2026</sub></p>
 <!-- AUTO:UPDATED:END -->
