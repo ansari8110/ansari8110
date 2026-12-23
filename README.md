@@ -31,7 +31,11 @@ Every project below is running live on Cloudflare. Click a button to try it.
 ### 📸 See them in action
 
 <!-- AUTO:GALLERY:START -->
-_Screenshots are added automatically every week._
+<table>
+<tr><td align="center" width="33%"><a href="https://wedd-ing-card-web.pages.dev"><img src="assets/screens/wedd.ing-card-web.jpg" alt="CardKaro (Wedd Cards) screenshot"/></a><br/><a href="https://wedd-ing-card-web.pages.dev"><b>CardKaro (Wedd Cards)</b></a></td><td align="center" width="33%"><a href="https://baithak-cafe-8vd.pages.dev"><img src="assets/screens/baithak-cafe.jpg" alt="Baithak Café screenshot"/></a><br/><a href="https://baithak-cafe-8vd.pages.dev"><b>Baithak Café</b></a></td><td align="center" width="33%"><a href="https://leadflow-ai-95t.pages.dev"><img src="assets/screens/leadflow-ai.jpg" alt="LeadFlow AI screenshot"/></a><br/><a href="https://leadflow-ai-95t.pages.dev"><b>LeadFlow AI</b></a></td></tr>
+<tr><td align="center" width="33%"><a href="https://ai-mini-apps.pages.dev"><img src="assets/screens/ai-mini-apps.jpg" alt="AI Mini Apps screenshot"/></a><br/><a href="https://ai-mini-apps.pages.dev"><b>AI Mini Apps</b></a></td><td align="center" width="33%"><a href="https://outfitchecker-app.pages.dev"><img src="assets/screens/outfit-checker.jpg" alt="Outfit Checker screenshot"/></a><br/><a href="https://outfitchecker-app.pages.dev"><b>Outfit Checker</b></a></td><td align="center" width="33%"><a href="https://shopinventory-app.pages.dev"><img src="assets/screens/shop-inventory-web.jpg" alt="ShopStock POS screenshot"/></a><br/><a href="https://shopinventory-app.pages.dev"><b>ShopStock POS</b></a></td></tr>
+<tr><td align="center" width="33%"><a href="https://chai-crumbs-cafe.pages.dev"><img src="assets/screens/chai-crumbs-cafe.jpg" alt="Chai & Crumbs Café screenshot"/></a><br/><a href="https://chai-crumbs-cafe.pages.dev"><b>Chai & Crumbs Café</b></a></td></tr>
+</table>
 <!-- AUTO:GALLERY:END -->
 
 ## 🚀 Why work with me
