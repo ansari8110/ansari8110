@@ -28,6 +28,12 @@ Every project below is running live on Cloudflare. Click a button to try it.
 | 🧾 **ShopStock POS** | Inventory and point-of-sale app for retail shops with a live dashboard | [**▶ Open live**](https://shopinventory-app.pages.dev) |
 | 🍰 **Chai & Crumbs Café** | Mobile-first café landing page with WhatsApp table booking and live open/closed status | [**▶ Open live**](https://chai-crumbs-cafe.pages.dev) |
 
+### 📸 See them in action
+
+<!-- AUTO:GALLERY:START -->
+_Screenshots are added automatically every week._
+<!-- AUTO:GALLERY:END -->
+
 ## 🚀 Why work with me
 
 - **I ship complete products, not demos.** Frontend, backend, mobile, database, deployment and docs, end to end.
@@ -68,6 +74,11 @@ Every project below is running live on Cloudflare. Click a button to try it.
 |:-:|:-:|:-:|:-:|
 | **8** | **0** | **8** | JavaScript (5) · CSS (1) · HTML (1) · TypeScript (1) |
 <!-- AUTO:STATS:END -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ansari8110/ansari8110/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ansari8110/ansari8110/output/github-snake.svg"/>
+</picture>
 
 ### 🔨 Recently shipped
 

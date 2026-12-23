@@ -1,9 +1,9 @@
 {
-  "wedd.ing-card-web": "https://wedd-ing-card-web.pages.dev",
-  "baithak-cafe": "https://baithak-cafe-8vd.pages.dev",
-  "leadflow-ai": "https://leadflow-ai-95t.pages.dev",
-  "ai-mini-apps": "https://ai-mini-apps.pages.dev",
-  "outfit-checker": "https://outfitchecker-app.pages.dev",
-  "shop-inventory-web": "https://shopinventory-app.pages.dev",
-  "chai-crumbs-cafe": "https://chai-crumbs-cafe.pages.dev"
+  "wedd.ing-card-web": {"title": "CardKaro (Wedd Cards)", "url": "https://wedd-ing-card-web.pages.dev"},
+  "baithak-cafe": {"title": "Baithak Café", "url": "https://baithak-cafe-8vd.pages.dev"},
+  "leadflow-ai": {"title": "LeadFlow AI", "url": "https://leadflow-ai-95t.pages.dev"},
+  "ai-mini-apps": {"title": "AI Mini Apps", "url": "https://ai-mini-apps.pages.dev"},
+  "outfit-checker": {"title": "Outfit Checker", "url": "https://outfitchecker-app.pages.dev"},
+  "shop-inventory-web": {"title": "ShopStock POS", "url": "https://shopinventory-app.pages.dev"},
+  "chai-crumbs-cafe": {"title": "Chai & Crumbs Café", "url": "https://chai-crumbs-cafe.pages.dev"}
 }

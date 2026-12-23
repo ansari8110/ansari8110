@@ -85,7 +85,7 @@ def main():
     for r in recent:
         day = r["pushed_at"][:10]
         desc = (r["description"] or "").strip()
-        url = r.get("homepage") or live_sites.get(r["name"])
+        url = r.get("homepage") or live_sites.get(r["name"], {}).get("url")
         live = f" · [▶ open live]({url})" if url else ""
         lines.append(
             f"- **[{r['name']}]({r['html_url']})**"
@@ -93,11 +93,24 @@ def main():
             + f" <sub>(updated {day}{live})</sub>"
         )
 
+    shots = []
+    for name, site in live_sites.items():
+        img = f"assets/screens/{name}.jpg"
+        if os.path.exists(os.path.join(os.path.dirname(README), img)):
+            shots.append(
+                f'<td align="center" width="33%"><a href="{site["url"]}">'
+                f'<img src="{img}" alt="{site["title"]} screenshot"/></a><br/>'
+                f'<a href="{site["url"]}"><b>{site["title"]}</b></a></td>'
+            )
+    rows = ["<tr>" + "".join(shots[i:i + 3]) + "</tr>" for i in range(0, len(shots), 3)]
+    gallery = "<table>\n" + "\n".join(rows) + "\n</table>" if rows else "_Screenshots are added automatically every week._"
+
     today = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y")
     with open(README, encoding="utf-8") as f:
         text = f.read()
     new = replace(text, "STATS", stats)
     new = replace(new, "RECENT", "\n".join(lines) or "_Nothing public yet._")
+    new = replace(new, "GALLERY", gallery)
     new = replace(new, "UPDATED", f"<p align=\"center\"><sub>Last refreshed automatically on {today}</sub></p>")
     if new != text:
         with open(README, "w", encoding="utf-8") as f:
