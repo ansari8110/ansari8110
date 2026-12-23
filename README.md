@@ -20,7 +20,7 @@ Every project below is running live on Cloudflare. Click a button to try it.
 
 | Project | What it is | Try it |
 |---|---|---|
-| 💌 **CardKaro (Wedd Cards)** | Free wedding, birthday, festival and visiting card maker with 425 templates, a design studio and HD/PDF/MP4 download | [**▶ Open live**](https://wedd-ing-card-web.pages.dev) |
+| 💌 **CardKaro (Wedd Cards)** | Free wedding, birthday, festival and visiting card maker with 450+ templates, a design studio and HD/PDF/MP4 download | [**▶ Open live**](https://wedd-ing-card-web.pages.dev) |
 | ☕ **Baithak Café** | Hindi-first café website: menu, games, craft kits and events for a hangout café | [**▶ Open live**](https://baithak-cafe-8vd.pages.dev) |
 | ⚡ **LeadFlow AI** | AI lead automation: every website enquiry gets tagged and a personal AI reply in seconds, saved to a dashboard | [**▶ Open live**](https://leadflow-ai-95t.pages.dev) |
 | 🤖 **AI Mini Apps** | Free AI tools for small businesses, like a FAQ chatbot in English, Hindi and Hinglish | [**▶ Open live**](https://ai-mini-apps.pages.dev) |
@@ -53,7 +53,7 @@ Every project below is running live on Cloudflare. Click a button to try it.
 | **GST Billing & Inventory System** *(client project)* | Replaced manual bills for a Mumbai wholesale manufacturer: GST invoices (CGST/SGST/IGST auto-detected), UPI QR on every bill, live stock, customer ledgers, GSTR-1 style reports and WhatsApp payment reminders. | React, TypeScript, Tailwind, Cloudflare Pages & Functions |
 | **RideSync** | Two riders, two phones, one song in perfect sync: peer-to-peer audio sharing between Bluetooth helmet headsets with clock sync, jitter buffer and packet-loss concealment. | React Native, Kotlin, Media3/ExoPlayer, MediaCodec (Opus/AAC), Nearby Connections, Wi-Fi Direct |
 | **FitVision AI** | 3D virtual try-on: upload garment photos, get a 3D `.glb` model, build outfits layer by layer in a PBR studio. | React 18, TypeScript, Three.js / R3F, Zustand, Dexie (IndexedDB), Express |
-| [**Wedd Cards**](https://github.com/ansari8110/wedd.ing-card-web) | Free card & logo maker with 425 templates, a full design studio, animations and in-browser MP4 export. No sign-up, nothing uploaded. [Live](https://wedd-ing-card-web.pages.dev) | React, TypeScript, Canvas, WebCodecs |
+| [**Wedd Cards**](https://github.com/ansari8110/wedd.ing-card-web) | Free card & logo maker with 450+ templates, a full design studio, animations and in-browser MP4 export. No sign-up, nothing uploaded. [Live](https://wedd-ing-card-web.pages.dev) | React, TypeScript, Canvas, WebCodecs |
 | [**AI Mini Apps**](https://github.com/ansari8110/ai-mini-apps) | Free AI tools for small businesses, starting with a FAQ chatbot that answers in English, Hindi and Hinglish. [Live](https://ai-mini-apps.pages.dev) | JavaScript, Gemini API, Cloudflare Pages |
 | [**LeadFlow AI**](https://github.com/ansari8110/leadflow-ai) | Instant AI replies to website leads: classifies intent and urgency, drafts a personal email and saves the lead to a dashboard. [Live](https://leadflow-ai-95t.pages.dev) | Cloudflare Pages, Workers AI, D1, n8n |
 | **ReapWeek AI** | Migrated a Python FastAPI backend to a modern Node.js service with Cognito auth, DynamoDB, S3, Lambda and Swagger docs, plus web and mobile clients. | Node.js 24, Express 5, AWS SDK v3, Joi, React, React Native |
