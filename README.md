@@ -44,6 +44,7 @@ Every project below is running live on Cloudflare. Click a button to try it.
 - **I build for business results.** Every project starts with *who uses it and what it saves or earns them*.
 - **I learn fast and go deep.** From GST tax rules to Bluetooth audio sync to 3D mesh reconstruction.
 - **I keep costs low.** Many of my apps run on free tiers (Cloudflare Pages, Gemini free API) with zero server bills.
+- **I use AI the right way.** Claude helps me code, test and debug faster, and I review everything that ships.
 - **I communicate clearly.** Clean READMEs, clear API docs (Swagger/OpenAPI) and small, reviewable pull requests.
 
 ## 💼 Featured work
@@ -69,7 +70,25 @@ Every project below is running live on Cloudflare. Click a button to try it.
 **Backend:** Node.js · Express · REST APIs · Swagger/OpenAPI · Joi · Java
 **Cloud & data:** AWS (Cognito, DynamoDB, S3, Lambda) · Cloudflare Pages & Functions · IndexedDB
 **AI:** Google Gemini API · prompt design · AI features inside real products
+**AI dev tools:** Claude & Claude Code (Anthropic) for coding, testing, debugging and code review
 **Workflow:** Git & GitHub · GitHub Actions · code review · clean documentation
+
+## 🤖 How I build faster with AI
+
+I use **[Claude](https://claude.ai) and Claude Code** by Anthropic as my daily AI pair programmer. It helps me ship faster without cutting corners:
+
+- **Coding:** plan features, scaffold components and APIs, and refactor messy code into clean modules
+- **Testing:** write unit tests and edge cases, then run the app to check that it really works
+- **Debugging:** trace errors from logs and stack traces to the root cause, and fix them properly
+- **Code review:** catch bugs, security issues and performance problems before they reach users
+- **Automation:** GitHub Actions like the ones that keep this profile updated every day
+
+I stay in charge of the product. Claude speeds up the work, and I review, test and own every line that ships.
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-AI%20Pair%20Programmer-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-Testing%20%26%20Debugging-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
+</p>
 
 ## 📈 Live GitHub activity
 
