@@ -95,7 +95,7 @@ I stay in charge of the product. Claude speeds up the work, and I review, test a
 <!-- AUTO:STATS:START -->
 | Public projects | Stars earned | Active in last 30 days | Top languages |
 |:-:|:-:|:-:|:-:|
-| **8** | **0** | **8** | JavaScript (5) · CSS (1) · HTML (1) · TypeScript (1) |
+| **8** | **0** | **8** | JavaScript (5) · CSS (1) · TypeScript (1) · HTML (1) |
 <!-- AUTO:STATS:END -->
 
 <picture>
@@ -106,11 +106,11 @@ I stay in charge of the product. Claude speeds up the work, and I review, test a
 ### 🔨 Recently shipped
 
 <!-- AUTO:RECENT:START -->
-- **[wedd.ing-card-web](https://github.com/ansari8110/wedd.ing-card-web)**: Free online card & logo maker: 400+ wedding, birthday, festival and visiting card templates, a full design studio, animations and HD/PDF/MP4 export, all in the browser. <sub>(updated 2026-12-23 · [▶ open live](https://wedd-ing-card-web.pages.dev))</sub>
+- **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-23 · [▶ open live](https://chai-crumbs-cafe.pages.dev))</sub>
+- **[ai-mini-apps](https://github.com/ansari8110/ai-mini-apps)**: Small AI-powered web apps for small businesses, built with free AI APIs and deployed on Cloudflare Pages <sub>(updated 2026-12-23 · [▶ open live](https://ai-mini-apps.pages.dev))</sub>
+- **[leadflow-ai](https://github.com/ansari8110/leadflow-ai)**: AI lead automation: classifies website enquiries, writes personal reply emails and saves leads to a dashboard. Cloudflare Pages, Workers AI, D1, n8n. <sub>(updated 2026-12-23 · [▶ open live](https://leadflow-ai-95t.pages.dev))</sub>
 - **[baithak-cafe](https://github.com/ansari8110/baithak-cafe)**: बैठक कैफ़े - दोस्तों के साथ. Cafe website with menus, game zone, craft corner and browser arcade. <sub>(updated 2026-12-23 · [▶ open live](https://baithak-cafe-8vd.pages.dev))</sub>
-- **[glow-studio-booking](https://github.com/ansari8110/glow-studio-booking)**: Salon website with online booking: live time slots, no double bookings, booking lookup and cancel, admin schedule. Cloudflare Pages Functions + D1. <sub>(updated 2026-12-22)</sub>
-- **[leadflow-ai](https://github.com/ansari8110/leadflow-ai)**: AI lead automation: classifies website enquiries, writes personal reply emails and saves leads to a dashboard. Cloudflare Pages, Workers AI, D1, n8n. <sub>(updated 2026-12-22 · [▶ open live](https://leadflow-ai-95t.pages.dev))</sub>
-- **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-22 · [▶ open live](https://chai-crumbs-cafe.pages.dev))</sub>
+- **[slotkaro](https://github.com/ansari8110/slotkaro)**: Online booking for salons, clinics and tutors. React, Hono, Cloudflare Workers and D1. <sub>(updated 2026-12-23)</sub>
 <!-- AUTO:RECENT:END -->
 
 ## 🌱 How I grow, every day
@@ -130,5 +130,5 @@ I'm open to **full-time roles** (Frontend, Full-Stack, React Native) and **freel
 📍 Jaipur, India · 🌐 [See my live projects](#-live-projects-click-to-open) · 💬 [Message me on LinkedIn](https://www.linkedin.com/in/faisal-ansari-4b8a561b9) · ⭐ Like my work? Star a repo, it helps a lot!
 
 <!-- AUTO:UPDATED:START -->
-<p align="center"><sub>Last refreshed automatically on 23 Dec 2026</sub></p>
+<p align="center"><sub>Last refreshed automatically on 24 Dec 2026</sub></p>
 <!-- AUTO:UPDATED:END -->
