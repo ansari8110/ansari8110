@@ -106,11 +106,11 @@ I stay in charge of the product. Claude speeds up the work, and I review, test a
 ### 🔨 Recently shipped
 
 <!-- AUTO:RECENT:START -->
+- **[DRAW-PIPLINE](https://github.com/ansari8110/DRAW-PIPLINE)**: Drag-and-drop AI pipeline builder: connect LLM, prompt, condition, file and integration nodes on a visual canvas. React + React Flow. <sub>(updated 2026-12-25)</sub>
+- **[ai-mini-apps](https://github.com/ansari8110/ai-mini-apps)**: Small AI-powered web apps for small businesses, built with free AI APIs and deployed on Cloudflare Pages <sub>(updated 2026-12-24 · [▶ open live](https://ai-mini-apps.pages.dev))</sub>
 - **[chai-crumbs-cafe](https://github.com/ansari8110/chai-crumbs-cafe)**: Responsive café landing page: menu tabs, WhatsApp table booking, live open/closed status. Plain HTML, CSS and JS on Cloudflare Pages. <sub>(updated 2026-12-23 · [▶ open live](https://chai-crumbs-cafe.pages.dev))</sub>
-- **[ai-mini-apps](https://github.com/ansari8110/ai-mini-apps)**: Small AI-powered web apps for small businesses, built with free AI APIs and deployed on Cloudflare Pages <sub>(updated 2026-12-23 · [▶ open live](https://ai-mini-apps.pages.dev))</sub>
 - **[leadflow-ai](https://github.com/ansari8110/leadflow-ai)**: AI lead automation: classifies website enquiries, writes personal reply emails and saves leads to a dashboard. Cloudflare Pages, Workers AI, D1, n8n. <sub>(updated 2026-12-23 · [▶ open live](https://leadflow-ai-95t.pages.dev))</sub>
 - **[baithak-cafe](https://github.com/ansari8110/baithak-cafe)**: बैठक कैफ़े - दोस्तों के साथ. Cafe website with menus, game zone, craft corner and browser arcade. <sub>(updated 2026-12-23 · [▶ open live](https://baithak-cafe-8vd.pages.dev))</sub>
-- **[slotkaro](https://github.com/ansari8110/slotkaro)**: Online booking for salons, clinics and tutors. React, Hono, Cloudflare Workers and D1. <sub>(updated 2026-12-23)</sub>
 <!-- AUTO:RECENT:END -->
 
 ## 🌱 How I grow, every day
@@ -130,5 +130,5 @@ I'm open to **full-time roles** (Frontend, Full-Stack, React Native) and **freel
 📍 Jaipur, India · 🌐 [See my live projects](#-live-projects-click-to-open) · 💬 [Message me on LinkedIn](https://www.linkedin.com/in/faisal-ansari-4b8a561b9) · ⭐ Like my work? Star a repo, it helps a lot!
 
 <!-- AUTO:UPDATED:START -->
-<p align="center"><sub>Last refreshed automatically on 24 Dec 2026</sub></p>
+<p align="center"><sub>Last refreshed automatically on 25 Dec 2026</sub></p>
 <!-- AUTO:UPDATED:END -->
